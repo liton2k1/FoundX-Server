@@ -5,8 +5,8 @@
   "author": "Next Level Developer",
   "license": "MIT",
   "scripts": {
-    "start": "node init && node dist/server.js",
-    "dev": "node init && ts-node-dev --respawn --transpile-only src/server.ts"
+    "start": "node dist/server.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
